@@ -2,7 +2,7 @@ Welcome to the our42vent wiki!
 
 # 기획 문서
 - [UI wireframe](https://www.figma.com/file/amB1HdTTdS7GqL7fkEi5uK/%EC%9A%B0%EB%A6%AC42%EB%B2%A4%ED%8A%B8-Wireframe)
-- [UI draftk](https://www.figma.com/file/rYa5rRG182LLNLAvA4dm01/%EC%9A%B0%EB%A6%AC42%EB%B2%A4%ED%8A%B8-UI-draft-v1?node-id=0%3A1)
+- [UI draft](https://www.figma.com/file/rYa5rRG182LLNLAvA4dm01/%EC%9A%B0%EB%A6%AC42%EB%B2%A4%ED%8A%B8-UI-draft-v1?node-id=0%3A1)
 - [시나리오](https://github.com/innovationacademy-kr/our42vent/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [기술추출](https://github.com/innovationacademy-kr/our42vent/wiki/%EA%B8%B0%EB%8A%A5%EC%B6%94%EC%B6%9C)
 # 참고 자료
