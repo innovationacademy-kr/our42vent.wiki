@@ -13,6 +13,7 @@
 
 # ERD
 
+![우리42벤트 ERD screenshot](https://teal-grill-819.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd0dcfe82-ba4f-496c-ac57-f6b42567ddad%2Four42vent.png?table=block&id=4aaef2da-3fbb-481a-b45d-60da1df61430&spaceId=88c6cab1-76dd-4c3b-99b8-beec6fbf21c2&width=2000&userId=&cache=v2)
 [our42vent ERD Cloud](https://www.erdcloud.com/d/BByZMGEyvQX4SNfJ3)
 
 # Table 해설
