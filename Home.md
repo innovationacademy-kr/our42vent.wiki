@@ -6,6 +6,6 @@ Welcome to the our42vent wiki!
 - [시나리오](https://github.com/innovationacademy-kr/our42vent/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [기술 추출](https://github.com/innovationacademy-kr/our42vent/wiki/%EA%B8%B0%EB%8A%A5%EC%B6%94%EC%B6%9C)
 - [용어 정리](https://teal-grill-819.notion.site/3d47c169144346b18cb3d919d8953476)
-- [DB 설계]()
+- [DB 설계](https://github.com/innovationacademy-kr/our42vent/wiki/DB-%EC%84%A4%EA%B3%84)
 # 참고 자료
 - [Resources 노션 페이지](https://teal-grill-819.notion.site/Resources-dc6d2e9080e84428afb702ce8bf9a15f)
