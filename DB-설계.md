@@ -1,8 +1,6 @@
-# DB 설계
+[DB 설계 노션 페이지](https://teal-grill-819.notion.site/DB-ba95757a022043e4a10dff1015fee63e)
 
-비즈니스 로직 → ERD → DB 구현
-
-## 비즈니스 로직 데이터 HIGHLIGHT
+# 비즈니스 로직 데이터 HIGHLIGHT
 
 [시나리오](https://www.notion.so/6e05f35246b242b9968d83a6c2657133) 기반으로 필요한 테이블✅, 데이터 📌으로 highlight
 
@@ -13,13 +11,13 @@
 - 등록한✅ 이벤트 정보 확인 시 category📌, title📌, beginAt📌, 소요시간, location📌, personInCharge📌, topic📌, details📌 표시
 - 내가 생성한 이벤트✅ 페이지에서 title📌, beginAt📌, endAt📌, location📌, category📌 표시
 
-## ERD
+# ERD
 
 [our42vent ERD Cloud](https://www.erdcloud.com/d/BByZMGEyvQX4SNfJ3)
 
-## Table 해설
+# Table 해설
 
-### event
+## event
 
 | FIELD | TYPE | NULL/NOT NULL | COMMENT |
 | --- | --- | --- | --- |
@@ -32,11 +30,11 @@
 | location | `VARCHAR(256)` | NOT NULL | 장소<br />256 ascii /  64 characters (utf8 max bytes)<br />대한민국에서 가장 긴 주소:<br />부산광역시 강서구 녹산산단382로14번가길 10~29번지(송정동) (78 bytes)<br />넉넉하게 256 bytes |
 | category | `INT` | NOT NULL | 카테고리<br />특정 카테고리 int로 조건 확인해 식별? / enum value로 식별? |
 | topic | `VARCHAR(512)` | NOT NULL | 주제<br />512 ascii /  128 characters (utf8 max bytes) |
-| details | `VARCHAR(4096)` | NULL | 상세 설명<br />4096 ascii /  1024 characters (utf8 max bytes)<br />``꽤 긴 42swin 홍보글 (2078 byte) |
+| details | `VARCHAR(4096)` | NULL | 상세 설명<br />4096 ascii /  1024 characters (utf8 max bytes)<br />꽤 긴 42swin 홍보글 (2078 byte) |
 | createdAt | `DATETIME` | NOT NULL | 생성 시간 |
 | modifiedAt | `DATETIME` | NOT NULL | 수정 시간<br />생성 시 생성 시간으로 초기화, 이후 생성자가 수정하면 업데이트 |
 
-### user
+## user
 
 | FIELD | TYPE | NULL/NOT NULL | COMMENT |
 | --- | --- | --- | --- |
@@ -46,7 +44,7 @@
 | createdAt | `DATETIME` | NOT NULL | 첫 로그인 시간 |
 | updatedAt | `DATETIME` | NOT NULL | 수정 시간<br />첫 로그인 시 첫 로그인 시간으로 초기화, user data 변경 시 업데이트 |
 
-### myEvent
+## myEvent
 
 | FIELD | TYPE | NULL/NOT NULL | COMMENT |
 | --- | --- | --- | --- |
