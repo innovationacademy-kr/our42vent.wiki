@@ -41,7 +41,7 @@
 | --- | --- | --- | --- |
 | id (PK) | `INT` | NOT NULL | auto increment, 해당 사용자 고유 ID |
 | name | `VARCHAR(64)` | NOT NULL | 인트라 ID (e.g. ghan, yongjule)<br />64 ascii / 16 characters (utf8 max bytes) |
-| profileImage | `VARCHAR(256)` | NOT NULL | 인트라 프로필 사진 링크<br />256 ascii / 64 characters (utf8 max bytes)<br />”https://cdn.intra.42.fr/users/[이미지 파일 명]” |
+| profileImage | `VARCHAR(256)` | NOT NULL | 인트라 프로필 사진 링크<br />256 ascii / 64 characters (utf8 max bytes)<br />”https://cdn.intra.42.fr/users/[이미지_파일명]” |
 | createdAt | `DATETIME` | NOT NULL | 첫 로그인 시간 |
 | updatedAt | `DATETIME` | NOT NULL | 수정 시간<br />첫 로그인 시 첫 로그인 시간으로 초기화, user data 변경 시 업데이트 |
 
