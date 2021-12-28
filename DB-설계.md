@@ -13,7 +13,8 @@
 
 # ERD
 
-![우리42벤트 ERD screenshot](https://teal-grill-819.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd0dcfe82-ba4f-496c-ac57-f6b42567ddad%2Four42vent.png?table=block&id=4aaef2da-3fbb-481a-b45d-60da1df61430&spaceId=88c6cab1-76dd-4c3b-99b8-beec6fbf21c2&width=2000&userId=&cache=v2)
+![우리42벤트 ERD screenshot](https://teal-grill-819.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F74114a39-c314-48f5-aa19-b06bba7354ed%2FScreen_Shot_2021-12-28_at_10.24.57_AM.png?table=block&id=08cc96a2-3416-44f4-bc7e-c2bce9ec3fa4&spaceId=88c6cab1-76dd-4c3b-99b8-beec6fbf21c2&width=1440&userId=&cache=v2)
+
 [our42vent ERD Cloud](https://www.erdcloud.com/d/BByZMGEyvQX4SNfJ3)
 
 # Table 해설
@@ -29,7 +30,7 @@
 | beginAt | `DATETIME` | NOT NULL | 시작 시간 |
 | endAt | `DATETIME` | NOT NULL | 종료 시간 |
 | location | `VARCHAR(256)` | NOT NULL | 장소<br />256 ascii /  64 characters (utf8 max bytes)<br />대한민국에서 가장 긴 주소:<br />부산광역시 강서구 녹산산단382로14번가길 10~29번지(송정동) (78 bytes)<br />넉넉하게 256 bytes |
-| category | `INT` | NOT NULL | 카테고리<br />특정 카테고리 int로 조건 확인해 식별? / enum value로 식별? |
+| category | `ENUM` | NOT NULL | 카테고리<br />특정 카테고리 enum value로 식별 |
 | topic | `VARCHAR(512)` | NOT NULL | 주제<br />512 ascii /  128 characters (utf8 max bytes) |
 | details | `VARCHAR(4096)` | NULL | 상세 설명<br />4096 ascii /  1024 characters (utf8 max bytes)<br />꽤 긴 42swin 홍보글 (2078 byte) |
 | createdAt | `DATETIME` | NOT NULL | 생성 시간 |
