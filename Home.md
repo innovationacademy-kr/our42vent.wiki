@@ -9,6 +9,6 @@ Welcome to the our42vent wiki!
 - [DB 설계](https://github.com/innovationacademy-kr/our42vent/wiki/DB-%EC%84%A4%EA%B3%84)
 - [디렉토리 구조](https://github.com/innovationacademy-kr/our42vent/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 # DevLog
-- [✏️ 우리42벤트 DevLog 노션](https://teal-grill-819.notion.site/42-DevLog-4160c05eb5bf473e8955c2c5c260b693)
+- [✏️ 우리42벤트 DevLog 노션](https://teal-grill-819.notion.site/42-DevLog-88791cfa191b42c9a4bc46103bfede46)
 # 참고 자료
 - [Resources 노션 페이지](https://teal-grill-819.notion.site/Resources-dc6d2e9080e84428afb702ce8bf9a15f)
